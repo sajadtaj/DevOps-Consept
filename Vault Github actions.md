@@ -9,6 +9,24 @@
 ### تصویر مفهومی (Sequence)
 
 ```mermaid
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 sequenceDiagram
   participant Dev as Developer
   participant GH as GitHub Actions
